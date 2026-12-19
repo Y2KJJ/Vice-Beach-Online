@@ -1,0 +1,6 @@
+{
+  "name": "Vice Beach Online",
+  "description": "Cross-platform 3D open-world multiplayer sandbox with lobbies, character creator, vehicles, gangs, heists, and real-time combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
